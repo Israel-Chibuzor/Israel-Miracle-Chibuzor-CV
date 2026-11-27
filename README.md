@@ -1,4 +1,4 @@
-# Israel (Miracle) Chibuzor
+# Israel Miracle Chibuzor
 
 **Digital Storyteller | Social Media Manager | Virtual Assistant | Photographer & Video Editor**
 
